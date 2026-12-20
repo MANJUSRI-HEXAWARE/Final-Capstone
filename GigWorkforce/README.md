@@ -29,5 +29,3 @@ Console application (Python 3.13, SQL Server, MongoDB) for the Hexaware capstone
 ![Tests](docs/screenshots/tests.png)
 ![Activity log](docs/screenshots/activity_log.png)
 
-## AI assistance
-ChatGPT and Claude were used for planning, code generation and documentation.
